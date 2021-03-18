@@ -25,7 +25,7 @@ Audio Style: Battle sounds, with some orchestral background music
 
 ## Game screen and flow
 
-[[/images/Capture.JPG]]
+[[/images/Capture.jpeg]]
 
 ## User Interface
 
