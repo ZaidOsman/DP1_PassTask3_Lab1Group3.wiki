@@ -1,4 +1,4 @@
-Welcome to the DP1_PassTask3_Lab1Group3 wiki!
+# Welcome to the DP1_PassTask3_Lab1Group3 wiki!
 
 The Team:
 
@@ -7,5 +7,5 @@ The Team:
 * Aynsley Aaron Chong
 * Joshua Law Lik Zhiung
 
-The game we decided on is Battleship.
+The game we decided on is **Battleship**.
 
