@@ -23,6 +23,12 @@ Visual Style: Historic, Naval Battles
 
 Audio Style: Battle sounds, with some orchestral background music
 
+One player each will have two screens with 10 by 10 grid layout, one for positioning your attacks on your opponent’s and the other for positioning your fleet. The grid is positions are labelled, where the columns are labelled with letters from A to J, while the rows are labelled with numbers from 1 to 10.
+
+There will be a counter for each player’s turn. A successful attack is indicated with a red dot while a failed attack is indicated with a white ‘x’ mark. There is also a counter for the remaining ships count for each player and both players can see how many ships are remaining for both sides.
+
+The UI also shows the profile of both players’ profile and statistics, such as their username, which country they came from and how many games they have won and lost.
+
 ## Gameplay Screen
 
 [[/images/Gameplay.png]]
