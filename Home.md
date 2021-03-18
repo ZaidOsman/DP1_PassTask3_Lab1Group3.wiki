@@ -1,6 +1,6 @@
 # Welcome to the DP1_PassTask3_Lab1Group3 wiki!
 
-The Team:
+## The Team:
 
 * Zaid Bin Osman (Team Leader)
 * Ivan Ong Beng Tiong
