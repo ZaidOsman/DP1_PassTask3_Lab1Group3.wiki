@@ -23,7 +23,7 @@ Visual Style: Historic, Naval Battles
 
 Audio Style: Battle sounds, with some orchestral background music
 
-3. Gameplay Screen
+## Gameplay Screen
 
 [[/images/Gameplay.png]]
 
