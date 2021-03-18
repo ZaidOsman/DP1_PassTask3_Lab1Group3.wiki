@@ -47,3 +47,19 @@ This game is a tatical game where you need to guess where the opponent’s battl
 •	If you hit any battleship of your opponent with a size of 2 box and above, you have a chance to guess where is the next body part of the battleship, if you missed, it will be the enemies turn.
 
 To win This game, you need to find all you opponents battleship and destroy it, or being destroyed by the enemy and lost the game. The “Reveal my Fleet” button is to show you that what place have you placed on you fleet during the game, but it doesn’t shows you your opponents fleet.
+
+### Assets
+
+The following are some assets and dependencies that are required to run the game: 
+
+* Vector images for all the 6 different types of ships 
+* Background Image with the grid layout overlay on top for the board
+* “Explosion” sounds and “Firing” sounds for the gameplay
+* Background Music files
+* BattleShip.cs (temp. source filename)
+* Score.cs 
+* UpdateScreen.cs
+* Gameplay.cs
+
+
+
