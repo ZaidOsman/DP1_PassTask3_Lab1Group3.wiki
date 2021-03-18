@@ -23,6 +23,10 @@ Visual Style: Historic, Naval Battles
 
 Audio Style: Battle sounds, with some orchestral background music
 
+## Game screen and flow
+
+[[/images/Capture.jpg]]
+
 ## User Interface
 
 One player each will have two screens with 10 by 10 grid layout, one for positioning your attacks on your opponent’s and the other for positioning your fleet. The grid is positions are labelled, where the columns are labelled with letters from A to J, while the rows are labelled with numbers from 1 to 10.
