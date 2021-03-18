@@ -8,6 +8,7 @@ The Team:
 * Joshua Law Lik Zhiung
 
 The game we decided on is **Battleship**.
+
 [[/images/battleship-hero-logo.png]]
 
 3. Gameplay Screen
