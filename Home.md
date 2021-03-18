@@ -11,6 +11,18 @@ The game we decided on is **Battleship**.
 
 [[/images/battleship-hero-logo.png]]
 
+## Overview of the Game
+
+**Battleship**
+
+Battleship is a two player turn based game in which the goal is to destroy the enemy’s fleet before they destroy the player’s fleet. The game is set on a grid board, with each player having access to 6 ships on their fleets. 
+
+Target Platform: PC, Console, Mobiles
+
+Visual Style: Historic, Naval Battles
+
+Audio Style: Battle sounds, with some orchestral background music
+
 3. Gameplay Screen
 
 [[/images/Gameplay.png]]
