@@ -9,3 +9,10 @@ The Team:
 
 The game we decided on is **Battleship**.
 
+3. Gameplay Screen
+
+[[/images/Gameplay.png]]
+
+This game is a tatical game where you need to guess where the opponent’s battleship is and destroy them. Each player has 5 types of one ship which consist of the Carrier, BattleShip, Destroyer, Submarine and Patrol Boat. Each of the battleship has their own size which will be represented on the grid.
+•	Carrier has a size of 5 box in the grid.
+•	Battleship has a size of box in the grid.
